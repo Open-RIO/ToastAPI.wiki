@@ -1,5 +1,7 @@
 Deploying Toast to your RoboRIO
 ===
+**It is highly recommended to read the [Creating a Module -- Start to Finish](https://github.com/Open-RIO/ToastAPI/wiki/Creating-A-Toast-Module----Start-to-Finish) guide that covers everything with explanations and screenshots.**
+
 To deploy Toast and the necessary libraries to the RoboRIO, Toast uses the same system that is responsible for building and distributing modules, the Gradle Build System. Before you can deploy Toast, you must first setup Gradle on your computer. This is very simple and can be done one of two ways.  
 
 ## Method 1: Gradle Release
