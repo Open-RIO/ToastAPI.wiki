@@ -3,11 +3,8 @@ Creating a Toast Module from Start to Finish
 This tutorial covers the starting phases of how to build a module, deploy Toast to your RoboRIO and how to deploy your module. This tutorial covers Java modules.  
   
 ## Part 1: Getting your Tools
-Step 1: Download Hotplate. Go to [the Hotplate Releases Page](https://github.com/Open-RIO/HotPlate/releases) and download the latest version with the file labelled "ToastInstaller.exe"
-![](https://github.com/Open-RIO/ToastAPI/blob/development/doc/wiki/stf/2.png)  
-  
-Step 2: Go ahead and run this installer and HotPlate will be downloaded to your system and ready to use.  
-*NOTE: If you are running linux or mac, you must download [Ruby](https://www.ruby-lang.org/en/) and run 'gem install hotplate' to achieve the same effect. Mac comes with Ruby preinstalled with the OS.*  
+Step 1: Download Hotplate.
+You can find the HotPlate project page [here](http://www.github.com/Open-RIO/HotPlate). Install it for your platform and ensure that it works. 
   
 ## Part 2: Using your tools
 Step 1: Open a Command Prompt (cmd on windows, terminal on mac/linux) and run the ```cd``` command to change directory to your projects folder. This is where you Toast module will live. In this case, we are changing into the directory ```Documents/MyToastProjects```.  
