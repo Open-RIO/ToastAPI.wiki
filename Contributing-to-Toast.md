@@ -31,3 +31,8 @@ When building for Toast, there are some details that you should keep in mind.
 If you're building Toast on your local system for the first time, you must run ```gradlew build generateExternalPatches build```. This builds Toast, applies the patches to the Toast Jar, and reassembles. This is required to ensure patches are present in the Toast Jar
 ## Future Builds
 Future builds can be executed by just ```gradlew build```.
+
+# Step 5: Submitting your Changes
+If you want to submit your changes to us here at OpenRIO, simply push your changes to your forked repo and start a new pull request on this repo (Open-RIO/ToastAPI). Our Build Service will ensure your changes are compatible, and if they are, we'll go ahead and merge your changes.  
+  
+Thanks for Contributing to Toast, we look forward to working with you and seeing the amazing things this community is capable of!
