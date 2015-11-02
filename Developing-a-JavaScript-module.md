@@ -1,4 +1,4 @@
-Developing a Module -- JavaScript
+Developing a JavaScript module
 ===
 Thanks to the Oracle Nashorn Project, now included by default with JDK 8, JavaScript interpretation is possible and more powerful than ever in plain ol' Java. Toast utilizes Nashorn for configuration files, as well as extending module creation into this script interface. Because of this, Toast gives developers the power to write their modules in pure JavaScript, or a mix of Java and JavaScript.  
   
