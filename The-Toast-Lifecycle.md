@@ -1,5 +1,3 @@
-Toast Lifecycle Documentation
-===
 Welcome to the documentation for the Toast module loading and execution Lifecycle. This document is intended to demonstrate the load process in an easy-to-understand manner and explain in depth why it was chosen to be the way it is. This may look like a lot of phases, but in reality it only takes a few seconds to setup and the phases can be extremely useful in debugging.
 
 # Table of Contents

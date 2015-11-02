@@ -1,5 +1,3 @@
-Contributing to Toast
-===
 So you want to help on Toast, huh? That's great! We love contributions.
 Follow this guide to setup your Toast development environment, and how to make sure Toast works for you.  
   

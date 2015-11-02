@@ -1,5 +1,3 @@
-Coding with Toast
-===
 Toast runs on top of the WPILib library for FRC, which is very well understood and universal among most FRC Teams. WPILib provides tutorials for things like Motors, Digital IO, and Control Systems on their [Screensteps Page](https://wpilib.screenstepslive.com), so in the sake of not repeating instructions, code in the WPILib domain will not be covered in the Toast tutorials unless Toast has patched its front-end behavior.  
   
 # Your Module

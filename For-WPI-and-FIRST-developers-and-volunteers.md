@@ -1,5 +1,3 @@
-For WPI and FIRST developers and volunteers
-===
 This page is for anyone from the FIRST program or any developers working on WPILib or similar projects (such as RobotPy). This page contains a few backend details that will be useful for people in this demographic, and why Toast does it. This page assumes you have basic knowledge on what Toast is (the modular FRC loader) and what it's capable of.  
   
 ## UsageReporting

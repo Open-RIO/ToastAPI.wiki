@@ -1,5 +1,3 @@
-Creating a Toast Module from Start to Finish
-===
 This tutorial covers the starting phases of how to build a module, deploy Toast to your RoboRIO and how to deploy your module. This tutorial covers Java modules.  
   
 ## Part 1: Getting your Tools

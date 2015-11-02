@@ -1,5 +1,3 @@
-Developing a Module -- Java
-===
 **It is highly recommended to read the [Creating a Module -- Start to Finish](https://github.com/Open-RIO/ToastAPI/wiki/Creating-A-Toast-Module----Start-to-Finish) guide that covers everything with explanations and screenshots.**
 
 Java modules are the most abundant modules for Toast. Java modules run the fastest, have the widest access, and can be packaged nice and neat into a .jar file to be transported.  
