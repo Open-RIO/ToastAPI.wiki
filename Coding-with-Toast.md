@@ -48,6 +48,18 @@ StateTracker.addTransition(new StateListener.Transition() {
 });
 ```
 
+or, using the preferred Lambda syntax:
+
+```java
+StateTracker.addTicker(state -> {
+    // Yay, I'm ticking now!
+});
+
+StateTracker.addTransition((newstate, oldstate) -> {
+    // Yay, new state!
+});
+```
+
 # Logging
 Each module should create its own Logger instance. A Logger is Toast's solution to making a clean, and easy to read console log that is saved to file. If you're using HotPlate, this logger is setup for you, however, creating one yourself is really simple:
 ```java
@@ -78,6 +90,13 @@ Heartbeat.add(new HeartbeatListener() {
    public void onHeartbeat(int skipped_beats) {
       MyModule.log.info("duh-dunk!");
    }
+});
+```
+
+or, using the preferred Lambda syntax:
+```java
+Heartbeat.add(skipped -> {
+    MyModule.log.info("duh-dunk!");
 });
 ```
 
@@ -121,14 +140,17 @@ Async.schedule(new AsyncTask() {
 });
 ```
 
+or, using the preferred Lambda syntax:
+
+```java
+Async.schedule(() -> {
+    // Your Task is run here
+});
+```
+
 If you wish to wait for a task to finish, you can do so:
 ```java
-Future fut = Async.schedule(new AsyncTask() {
-   @Override
-   public void runTask() {
-     // Your Task is run here
-   }
-});
+Future fut = Async.schedule(() -> {});
 fut.get();
 ```
 
