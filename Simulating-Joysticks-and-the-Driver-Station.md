@@ -4,6 +4,7 @@ Before trying to connect with the driver station, please make sure of the follow
 - You must have **Bonjour** installed. This comes with Apple iTunes, and is most likely already on your computer. 
 
 Connecting to the Toast Simulator through the Driver Station is very simple.  
+- Open your ```Toast.conf``` configuration file (under ```run/toast/config/```) and change the ```sim.bonjour.enabled``` option to ```true```.
 - Open the Driver Station and under "Team Number" type "TOAST" (if TOAST fails to work, use 9990 instead)
 - Also ensure you are using the 2015 DS and FMS protocol
 ![](https://raw.githubusercontent.com/Open-RIO/ToastAPI/development/doc/resources/ds_connect.png)
