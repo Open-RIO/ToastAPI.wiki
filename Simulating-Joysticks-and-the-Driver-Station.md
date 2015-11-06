@@ -1,7 +1,7 @@
-As of Toast v2.0.1, the Simulation Environment has gained the ability to use the official FRC Driver Station (and the unofficial QDriverStation) as control targets. In short, this means that you can use real joysticks and the real driver station in a simulation environment. 
+As of Toast v2.0.1, the Simulation Environment has gained the ability to use the official FRC Driver Station (and the unofficial [QDriverStation](https://github.com/WinT-3794/QDriverStation)) as control targets. In short, this means that you can use real joysticks and the real driver station in a simulation environment. 
 
 Before trying to connect with the driver station, please make sure of the following details: 
-- You must have **Bonjour** installed. This comes with Apple iTunes, and is most likely already on your computer. 
+- You must have [**Bonjour**](https://www.apple.com/support/bonjour/) installed. This comes with Apple iTunes, and is most likely already on your computer. 
 
 Connecting to the Toast Simulator through the Driver Station is very simple.  
 - Open your ```Toast.conf``` configuration file (under ```run/toast/config/```) and change the ```sim.bonjour.enabled``` option to ```true```.
