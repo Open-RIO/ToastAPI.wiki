@@ -30,6 +30,47 @@ public void autonomousInit() {
 
 Unlike WPILib, you don't have to overload what you don't need to, so feel free to use what you need.  
   
+# Motors, Digital IO and Analog IO
+There's a minor difference between WPILib and Toast in the way that Motors, DIO and AIO are created. While strongly recommended, it's not required.
+
+Motors, DIO and AIO are handled by the `Registrar` class. The Registrar avoids port conflicts by making sure PWM, DIO and AIO ports are constructed only once, removing the chances of an Allocation Exception when created by multiple modules. Using the Registrar is very simple, as seen below:
+
+```java
+// Demonstration
+Talon myTalon = Registrar.talon(0);
+Talon myOtherTalon = Registrar.talon(0);
+Talon anotherTalon = Registrar.talon(1);
+
+myTalon == myOtherTalon        // True
+myTalon == anotherTalon        // False
+
+// Digital IO
+DigitalOutput digOut = Registrar.digitalOutput(0);
+DigitalInput digIn = Registrar.digitalInput(1);
+
+// Analog IO
+AnalogOutput anOut = Registrar.analogOutput(0);
+AnalogInput anIn = Registrar.analogInput(1);
+
+// Motors
+Talon talon = Registrar.talon(0);
+TalonSRX talonSRX = Registrar.talonSRX(1);    // PWM Talon SRX
+CANTalon canTalon = Registrar.canTalon(0);    // CAN Talon SRX
+
+Jaguar jaguar = Registrar.jaguar(2);          // PWM Jaguar
+CANJaguar canJaguar = Registrar.canJaguar(1); // CAN Jaguar
+
+Victor victor = Registrar.victor(3);
+VictorSP victorSP = Registrar.victorSP(4);
+```
+
+Hooks are provided for all supported motor controllers, digital IO and analog IO.
+
+If you require it, you may register your own types on the Registrar using the underlying `Registrar` instance in the static fields of the class. 
+```java
+MyCustomDIO myCustomDIO = Registrar.dioRegistrar.fetch(port, MyCustomDIO.class, () -> { new MyCustomDIO(port); });
+```
+
 # States
 States are Toast's way of dealing with the mode the Robot is in. These modes are known as Disabled, Autonomous, Teleop and Test. Toast provides an easy way to listen to State changes and react accordingly. This is done through the StateListener interfaces. A simple example is seen below:
 ```java
