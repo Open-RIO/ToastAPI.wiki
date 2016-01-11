@@ -2,8 +2,16 @@ This tutorial covers the starting phases of how to build a module, deploy Toast 
   
 ## Part 1: Getting your Tools
 Step 1: Download Hotplate.
-You can find the HotPlate project page [here](http://www.github.com/Open-RIO/HotPlate). Install it for your platform and ensure that it works. 
+To download HotPlate, follow these instructions: 
+
+- Windows  
+ - Install Ruby using the [Ruby Installer](http://rubyinstaller.org/). (Make sure to check the box that says "Add Ruby executables to your PATH")
+- Mac  
+ - While mac comes with a Ruby version preinstalled, you may reinstall using the rbenv package from Homebrew
+- Linux  
+ - It is recommended to use RVM to install ruby, however you can also run `sudo apt-get install ruby`.
   
+Running `gem install hotplate` in a command line terminal will install the HotPlate utility to your system.
 ## Part 2: Using your tools
 Step 1: Open a Command Prompt (cmd on windows, terminal on mac/linux) and run the ```cd``` command to change directory to your projects folder. This is where you Toast module will live. In this case, we are changing into the directory ```Documents/MyToastProjects```.  
   
