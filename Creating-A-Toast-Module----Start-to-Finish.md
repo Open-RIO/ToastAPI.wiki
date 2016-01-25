@@ -58,3 +58,6 @@ To build your module, simply open a command prompt in your Module directory and 
   
 To Deploy your module directly to your RoboRIO, run ```gradlew deploy``` instead. This will send the code to your RoboRIO and will restart the Robot's code.  
 ![](https://github.com/Open-RIO/ToastAPI/blob/development/doc/wiki/stf/14.png)  
+
+## Final Words
+If you're keeping your module on Github, or releasing the source in anyway, please take some time to read [this entry](https://github.com/Open-RIO/ToastAPI/wiki/Open-Sourcing-your-Toast-Module), which explains how people can build your module from source (Ruby and Hotplate are only required for building a module from scratch).
