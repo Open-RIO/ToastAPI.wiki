@@ -10,7 +10,6 @@ The first step to development is to fork the repository so you can work on it.
   
 # Step 2: Preparing for Development
 To set Toast up, follow these simple steps:
-- Run ```gradlew wpi```. This will fetch WPILib and its Sources from FIRST's servers so Toast can operate. WPILib and NetworkTables are both packaged with Toast when compiled and built into the final, distribution-ready jar.  
 - Run ```gradlew build eclipse``` if you're on the Eclipse IDE, or ```gradlew build idea``` if you're on IntelliJ. This will setup the Toast Patches and your development environment.  
 - Import the Toast project into your Eclipse Workspace, or open the IntelliJ project as you would with any other project.  
 
